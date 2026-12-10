@@ -33,6 +33,7 @@ assets/
   img/paracauari-512.png
   img/apple-touch-icon.png
   img/favicon.png
+  img/favicon.svg
 ```
 
 ### Onde mexer
