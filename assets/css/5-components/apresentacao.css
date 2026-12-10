@@ -1,0 +1,213 @@
+/* =========================================================
+   5-COMPONENTS / APRESENTACAO — Blocos da página de
+   apresentação do Paracauari (não listada). Carregado só nela.
+   Inclui a versão impressa, que é a que vira PDF.
+   ========================================================= */
+
+/* ---------- Cabeçalho da apresentação ---------- */
+.pres-hero {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: clamp(1.4rem, 3vw, 2.2rem);
+  align-items: center;
+}
+
+.pres-hero img {
+  width: 120px;
+  height: 120px;
+  border-radius: 22%;
+  border: 1px solid var(--line-soft);
+}
+
+.pres-hero .app-name {
+  margin-bottom: .35rem;
+}
+
+.pres-hero .lead {
+  margin-bottom: 0;
+}
+
+/* ---------- Grade de números ---------- */
+.pres-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1.6rem 2rem;
+}
+
+.pres-note {
+  margin-top: 1.6rem;
+  font-size: .85rem;
+  color: var(--muted);
+  max-width: 70ch;
+}
+
+/* ---------- Telas ---------- */
+.pres-shots {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.pres-shot {
+  margin: 0;
+}
+
+.pres-shot img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+
+.pres-shot figcaption {
+  margin-top: .7rem;
+  font-size: .9rem;
+  color: var(--ink-2);
+}
+
+.pres-shot figcaption strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .pres-shots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Ficha do responsável ---------- */
+.pres-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: .7rem 2rem;
+  margin: 0;
+}
+
+.pres-facts dt {
+  color: var(--muted);
+  font-size: .92rem;
+}
+
+.pres-facts dd {
+  margin: 0;
+  color: var(--ink);
+}
+
+@media (max-width: 560px) {
+  .pres-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .pres-facts {
+    grid-template-columns: 1fr;
+    gap: .2rem;
+  }
+
+  .pres-facts dd {
+    margin-bottom: .8rem;
+  }
+}
+
+/* ---------- Versão impressa (Salvar como PDF) ----------
+   Papel é claro: força os tokens do tema claro, tira o que é
+   só de navegação e evita quebrar card ou tela no meio. */
+@media print {
+  :root,
+  :root[data-theme="dark"] {
+    color-scheme: light;
+    --bg: #FFFFFF;
+    --bg-tint: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-2: #F3F4F7;
+    --ink: #0B0D12;
+    --ink-2: #3A4150;
+    --muted: #4B5263;
+    --line: #D9DCE2;
+    --line-soft: #E5E7EB;
+    --accent: #3453F0;
+  }
+
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: var(--ink);
+    font-size: 11pt;
+  }
+
+  .site-header,
+  .skip-link,
+  .pres-noprint {
+    display: none !important;
+  }
+
+  .section {
+    padding: 0 0 9mm;
+  }
+
+  .section-tint {
+    background: none;
+    border: 0;
+  }
+
+  .section-head {
+    margin-bottom: 4mm;
+  }
+
+  .wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+  .pres-shots {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5mm;
+  }
+
+  .pres-shot,
+  .card,
+  .stat,
+  .pres-facts {
+    break-inside: avoid;
+  }
+
+  .pres-break {
+    break-before: page;
+  }
+
+  .pres-keep {
+    break-inside: avoid;
+  }
+
+  .cards,
+  .pres-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5mm 7mm;
+  }
+
+  h2,
+  h3,
+  .section-head {
+    break-after: avoid;
+  }
+
+  .section-head {
+    break-inside: avoid;
+  }
+
+  a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .site-footer {
+    border-top: 1px solid var(--line);
+    padding-top: 4mm;
+  }
+}

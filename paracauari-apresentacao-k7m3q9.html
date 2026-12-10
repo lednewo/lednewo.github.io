@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Página não listada: nada no site aponta para ela e os buscadores
+       não devem indexá-la. Só em português (ver assets/js/pages/). -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Paracauari — Apresentação do aplicativo · Wendel Alves</title>
+  <meta name="description"
+    content="Apresentação do Paracauari (Guia do Marajó): funcionalidades, resultados e responsável técnico.">
+  <meta name="author" content="Wendel Alves">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0B0D12">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Paracauari — Apresentação do aplicativo">
+  <meta property="og:description"
+    content="Funcionalidades, resultados e responsável técnico do Paracauari, o guia digital de Soure e Salvaterra.">
+  <meta property="og:url" content="https://wendelalves.com/paracauari-apresentacao-k7m3q9.html">
+  <meta property="og:site_name" content="Wendel Alves">
+  <meta property="og:image" content="https://wendelalves.com/assets/img/paracauari-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Ícone do aplicativo Paracauari">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://wendelalves.com/assets/img/paracauari-512.png">
+
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS em camadas ITCSS: a ordem dos links é a ordem da cascata -->
+  <link rel="stylesheet" href="assets/css/1-settings/tokens.css">
+  <link rel="stylesheet" href="assets/css/2-generic/reset.css">
+  <link rel="stylesheet" href="assets/css/3-elements/base.css">
+  <link rel="stylesheet" href="assets/css/4-layout/layout.css">
+  <link rel="stylesheet" href="assets/css/5-components/controls.css">
+  <link rel="stylesheet" href="assets/css/5-components/content.css">
+  <link rel="stylesheet" href="assets/css/5-components/apresentacao.css">
+  <link rel="stylesheet" href="assets/css/6-utilities/motion.css">
+
+  <script>
+    // Aplica a escolha antes da primeira pintura. Sem escolha, sempre escuro.
+    var theme = 'dark';
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') theme = savedTheme;
+    } catch (e) { }
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#FAFAFB' : '#0B0D12';
+  </script>
+</head>
+
+<body data-doc-title="pres.doc.title" data-doc-desc="pres.doc.desc">
+
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header" id="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html#inicio">
+        <img class="brand-mark" src="assets/img/ws-symbol-small-color.svg" alt="" width="30" height="30">
+        <span class="brand-text" translate="no">Wendel Alves</span>
+      </a>
+
+      <div class="header-tools">
+        <button class="btn btn-ghost btn-sm pres-noprint" type="button" onclick="window.print()">Salvar como PDF</button>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema claro e escuro"
+          aria-pressed="true">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" />
+            <path
+              d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 14.2A8.4 8.4 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <!-- Abertura -->
+    <section class="section">
+      <div class="wrap">
+        <div class="pres-hero">
+          <img src="assets/img/paracauari-512.png"
+            alt="Ícone do aplicativo Paracauari: a letra P em grafismo marajoara, em creme sobre vermelho" width="512"
+            height="512" fetchpriority="high" decoding="async">
+          <div>
+            <p class="eyebrow">Apresentação do aplicativo</p>
+            <h1 class="app-name"><span translate="no">Paracauari</span> — Guia do Marajó</h1>
+            <p class="lead">Aplicativo de turismo, comércio local e cultura de Soure e Salvaterra, na Ilha de Marajó
+              (PA). Publicado na App Store e no Google Play, em funcionamento e com atualizações contínuas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O que resolve -->
+    <section class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Para que serve</p>
+          <h2>Um só lugar para quem visita, quem vende e quem organiza</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="card-label">Visitantes e moradores</span>
+            <h3>Informação organizada</h3>
+            <p>Onde ficar, comer e comprar, atrativos, horários das travessias, tábua de maré e a agenda de eventos
+              das duas cidades, no celular.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">Comércio local</span>
+            <h3>Visibilidade digital</h3>
+            <p>Pousadas, restaurantes, bares, artesãos e comércio cadastrados com fotos, endereço, avaliações e
+              contato direto, além de promoções divulgadas por notificação.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">Cultura e grandes eventos</span>
+            <h3>Divulgação e acompanhamento</h3>
+            <p>Calendário cultural, notificações de eventos e acompanhamento ao vivo de procissões e corridas, com
+              o trajeto em tempo real no mapa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resultados -->
+    <section class="section pres-break pres-keep">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Resultado recente</p>
+          <h2>Círio de Nossa Senhora de Nazaré — novembro de 2026</h2>
+          <p class="section-sub">O aplicativo transmitiu ao vivo as romarias do Círio: a localização da berlinda no
+            mapa, o trajeto, a distância até a chegada, a linha do tempo e mensagens enviadas aos fiéis por
+            notificação.</p>
+        </div>
+        <div class="pres-stats">
+          <div class="stat"><strong>8</strong><span>romarias acompanhadas ao vivo</span></div>
+          <div class="stat"><strong>3.433</strong><span>acessos ao acompanhamento nos dias de romaria</span></div>
+          <div class="stat"><strong>1.243</strong><span>acessos no dia de maior movimento (6 de novembro)</span></div>
+          <div class="stat"><strong>866</strong><span>acessos na maior romaria (7 de novembro)</span></div>
+          <div class="stat"><strong>≈ 429</strong><span>acessos em média por romaria</span></div>
+          <div class="stat"><strong>3.562</strong><span>acessos no período, incluindo os dias sem romaria</span>
+          </div>
+        </div>
+        <p class="pres-note">Fonte: Google Analytics (Firebase). Cada abertura da tela de acompanhamento ao vivo conta
+          como um acesso; a mesma pessoa pode ter aberto a tela mais de uma vez.</p>
+      </div>
+    </section>
+
+    <!-- Telas -->
+    <section class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">O aplicativo</p>
+          <h2>Telas principais</h2>
+        </div>
+        <div class="pres-shots">
+          <figure class="pres-shot">
+            <img src="assets/img/paracauari-tela-inicio.jpg" width="738" height="1530" loading="lazy"
+              decoding="async"
+              alt="Tela inicial: seletor entre Soure e Salvaterra, busca, categorias (pousadas, restaurantes, artesanato, transporte, atrativos, eventos) e negócios em destaque">
+            <figcaption><strong>Início</strong>Escolha da cidade, busca, categorias e destaques.</figcaption>
+          </figure>
+          <figure class="pres-shot">
+            <img src="assets/img/paracauari-tela-diretorio.jpg" width="738" height="1530" loading="lazy"
+              decoding="async"
+              alt="Tela do diretório: lista de negócios locais verificados com foto, avaliação, categoria e endereço, com filtros por tipo">
+            <figcaption><strong>Diretório</strong>Negócios locais verificados, com filtros e busca.</figcaption>
+          </figure>
+          <figure class="pres-shot">
+            <img src="assets/img/paracauari-tela-guia.jpg" width="738" height="1530" loading="lazy"
+              decoding="async"
+              alt="Tela do guia prático: perto de mim, travessias, tábua de maré, lendas do Marajó e artigos sobre culinária, história e como chegar">
+            <figcaption><strong>Guia prático</strong>Mapa, travessias, maré, lendas e artigos.</figcaption>
+          </figure>
+          <figure class="pres-shot">
+            <img src="assets/img/paracauari-tela-agenda.jpg" width="738" height="1530" loading="lazy"
+              decoding="async"
+              alt="Tela da agenda cultural: calendário do mês com a quantidade de eventos por dia e a lista dos próximos eventos">
+            <figcaption><strong>Agenda cultural</strong>Calendário do mês e próximos eventos.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Funcionalidades</p>
+          <h2>O que o aplicativo oferece hoje</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="card-label">Comércio</span>
+            <h3>Diretório de negócios</h3>
+            <p>Pousadas, restaurantes, bares, artesanato e comércio de cada cidade, com fotos, avaliações, endereço,
+              redes sociais e contato direto. Os próprios donos cadastram, e cada cadastro passa por aprovação antes
+              de aparecer.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">Turismo</span>
+            <h3>Atrativos e guia prático</h3>
+            <p>Atrativos turísticos, mapa do que está perto do usuário, horários de balsa e rabeta entre Soure e
+              Salvaterra, tábua de maré do mês, lendas do Marajó e artigos sobre culinária, história e como chegar.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-label">Cultura</span>
+            <h3>Agenda de eventos</h3>
+            <p>Calendário mensal por cidade, com eventos únicos e recorrentes. O usuário recebe notificação dos eventos
+              do dia e dos que estão para começar.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">Ao vivo</span>
+            <h3>Procissões e romarias</h3>
+            <p>Posição da berlinda no mapa em tempo real, trajeto, distância até a chegada, linha do tempo dos pontos
+              de passagem, mensagens aos fiéis e fotos da berlinda para baixar.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">Ao vivo</span>
+            <h3>Corridas de rua</h3>
+            <p>Acompanhamento de corridas por etapa, com largada, passagens pelos pontos do percurso e chegada, e
+              notificações de largada e chegada.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">Comunicação</span>
+            <h3>Notificações e promoções</h3>
+            <p>Avisos por notificação de eventos, romarias, corridas e promoções relâmpago do comércio local, com
+              início e fim programados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gestão e segurança -->
+    <section class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Gestão e segurança</p>
+          <h2>Conteúdo atualizado por quem conhece a cidade</h2>
+          <p class="section-sub">A administração é feita dentro do próprio aplicativo, sem depender do desenvolvedor
+            para cada mudança.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="card-label">Acesso</span>
+            <h3>Seis níveis de permissão</h3>
+            <p>Visitante, dono de negócio, criador de eventos, operador de procissão, operador de corrida e
+              administrador. Cada um vê e altera só o que lhe cabe, e os operadores ficam limitados à sua cidade.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">Infraestrutura</span>
+            <h3>Google Cloud e Firebase</h3>
+            <p>Banco de dados, autenticação, armazenamento de fotos e notificações na infraestrutura do Google, com
+              regras de acesso aplicadas no servidor.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">Privacidade</span>
+            <h3>Dados do usuário</h3>
+            <p>Termos de serviço publicados, exclusão da conta pelo próprio usuário dentro do app e estatísticas de uso
+              coletadas sem identificador de publicidade.</p>
+          </article>
+        </div>
+        <ul class="chips" aria-label="Tecnologias">
+          <li translate="no">Flutter</li>
+          <li translate="no">Android</li>
+          <li translate="no">iOS</li>
+          <li translate="no">Firebase</li>
+          <li translate="no">Cloud Firestore</li>
+          <li translate="no">Cloud Functions</li>
+          <li translate="no">Firebase Cloud Messaging</li>
+          <li translate="no">Google Analytics</li>
+          <li translate="no">OpenStreetMap</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Responsável -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Responsável técnico</p>
+          <h2>Quem desenvolve e mantém</h2>
+          <p class="section-sub">Todo o ciclo do produto é feito pelo mesmo responsável: telas, código, servidor,
+            publicação nas lojas, suporte e atualizações.</p>
+        </div>
+        <dl class="pres-facts">
+          <dt>Desenvolvedor</dt>
+          <dd translate="no">Wendel Alves</dd>
+          <dt>Empresa</dt>
+          <dd translate="no">W S SOFTWARE · CNPJ 69.751.715/0001-82</dd>
+          <dt>WhatsApp</dt>
+          <dd><a href="https://wa.me/5591986335693" target="_blank" rel="noopener">(91) 98633-5693</a></dd>
+          <dt>E-mail</dt>
+          <dd><a href="mailto:wendel.alvessousa02@gmail.com">wendel.alvessousa02@gmail.com</a></dd>
+          <dt>App Store</dt>
+          <dd><a href="https://apps.apple.com/br/app/paracauari/id6797612300" target="_blank"
+              rel="noopener">apps.apple.com/br/app/paracauari/id6797612300</a></dd>
+          <dt>Google Play</dt>
+          <dd><a href="https://play.google.com/store/apps/details?id=com.wendel.guiamarajo" target="_blank"
+              rel="noopener">play.google.com/store/apps/details?id=com.wendel.guiamarajo</a></dd>
+          <dt>Termos de serviço</dt>
+          <dd><a href="paracauari-termos.html">wendelalves.com/paracauari-termos.html</a></dd>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand" translate="no">Wendel Alves</p>
+      <p class="footer-note">Aplicativos móveis para Android e iOS · Ilha de Marajó, Pará — Brasil</p>
+      <p class="footer-copy">© <span id="year">2026</span> Wendel Alves · <span translate="no">W S SOFTWARE · CNPJ 69.751.715/0001-82</span></p>
+    </div>
+  </footer>
+
+  <!-- Scripts: cada arquivo só define seu módulo; main.js inicializa, por último.
+       O script da página vem logo depois do dicionário: ele acrescenta o título
+       desta página e desliga o inglês. -->
+  <script src="assets/js/i18n/dictionary.js" defer></script>
+  <script src="assets/js/pages/paracauari-apresentacao.js" defer></script>
+  <script src="assets/js/i18n/translator.js" defer></script>
+  <script src="assets/js/modules/theme.js" defer></script>
+  <script src="assets/js/modules/navigation.js" defer></script>
+  <script src="assets/js/modules/clipboard.js" defer></script>
+  <script src="assets/js/modules/year.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
