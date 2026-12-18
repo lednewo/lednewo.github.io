@@ -1,9 +1,76 @@
-/* =========================================================
-   6-UTILITIES — Preferências de movimento.
-   Última camada da cascata: pode sobrescrever qualquer regra.
-   O site só tem transições curtas de hover; quem pede menos
-   movimento não recebe nenhuma.
-   ========================================================= */
+/* As entradas só afetam a tela. O conteúdo permanece visível sem JS e na impressão. */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+}
+
+@keyframes unfold {
+  from { transform: translateX(-50%) scaleX(0); }
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(.9) rotate(-6deg); }
+  70% { transform: scale(1.025) rotate(1deg); }
+}
+
+@keyframes menu-in {
+  from { opacity: 0; transform: translateY(-6px); }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .hero-inner > *,
+  .app-body > *,
+  .pres-hero > div,
+  .is-entering {
+    animation: rise 420ms cubic-bezier(.2, .75, .25, 1) backwards;
+  }
+
+  .hero-title, .app-body .app-name, .pres-hero > div { animation-delay: 55ms; }
+  .hero .lead, .app-desc { animation-delay: 110ms; }
+  .hero-actions, .store-links, .app-legal { animation-delay: 165ms; }
+
+  .hero::after {
+    transform-origin: left;
+    animation: unfold 600ms 160ms cubic-bezier(.2, .75, .25, 1) backwards;
+  }
+
+  .app-visual img, .pres-hero img {
+    animation: pop 460ms ease-out;
+  }
+
+  .copy-btn.is-copied .icon-check {
+    animation: pop 220ms ease-out;
+  }
+
+  .is-entering:nth-child(2) { animation-delay: 55ms; }
+  .is-entering:nth-child(3) { animation-delay: 110ms; }
+  .is-entering:nth-child(4) { animation-delay: 165ms; }
+
+  :is(.hero-actions, .store-links, .is-entering):focus-within {
+    animation: none;
+  }
+
+  :is(.btn, .store, .social, .copy-btn, .theme-toggle, .menu-toggle) {
+    transition-property: color, background-color, border-color, scale;
+    transition-duration: 200ms, 200ms, 200ms, 150ms;
+  }
+
+  :is(.btn, .store, .social, .copy-btn, .theme-toggle, .menu-toggle):active {
+    scale: .97;
+    transition-duration: 80ms;
+  }
+
+  .app-card-icon { transition: transform 220ms ease-out; }
+  .app-card:focus-visible .app-card-arrow { transform: translateX(4px); }
+
+  @media (hover: hover) and (pointer: fine) {
+    .app-card:hover .app-card-arrow { transform: translateX(4px); }
+    .app-card:hover .app-card-icon { transform: scale(1.045) rotate(-3deg); }
+  }
+
+  @media (max-width: 840px) {
+    .nav.is-open { animation: menu-in 180ms ease-out; }
+  }
+}
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -14,6 +81,6 @@
   *::before,
   *::after {
     animation: none !important;
-    transition-duration: .01ms !important;
+    transition: none !important;
   }
 }

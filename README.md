@@ -21,7 +21,7 @@ assets/
     4-layout/layout.css        wrap, cabeçalho, hero, seções, rodapé
     5-components/controls.css  botões, nav, idioma, tema, menu
     5-components/content.css   cards, ficha do app, lojas, chips, redes
-    6-utilities/motion.css     prefers-reduced-motion
+    6-utilities/motion.css     entradas, interações e movimento reduzido
   js/
     i18n/dictionary.js         todos os textos (pt e en)
     i18n/translator.js         aplica o dicionário ao documento
@@ -29,6 +29,7 @@ assets/
     modules/navigation.js      menu, cabeçalho fixo, scroll spy
     modules/clipboard.js       copiar e-mail com confirmação
     modules/year.js            ano do rodapé
+    modules/motion.js         animação única ao entrar na área visível
     main.js                    ponto de entrada (ordem de inicialização)
   img/paracauari-512.png
   img/apple-touch-icon.png

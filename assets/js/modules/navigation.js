@@ -23,6 +23,7 @@ window.WA.navigation = (function () {
     toggle.addEventListener('click', function () {
       const open = nav.classList.toggle('is-open');
       toggle.setAttribute('aria-expanded', String(open));
+      if (open) nav.querySelector('a').focus({ preventScroll: true });
     });
 
     nav.querySelectorAll('a').forEach(function (link) {

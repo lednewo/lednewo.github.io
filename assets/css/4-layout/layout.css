@@ -240,5 +240,9 @@
   .brand-text { font-size: .95rem; }
   .brand-mark { width: 24px; height: 24px; }
   .hero-title br { display: none; }
-  .email-address { font-size: .8rem; padding-inline: .8rem; }
+}
+
+@media (max-width: 359px) {
+  .header-inner { padding-inline: 12px; }
+  .brand-text { font-size: .875rem; }
 }

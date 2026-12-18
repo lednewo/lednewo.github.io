@@ -15,4 +15,5 @@
   WA.clipboard.init();
   WA.year.init();
   WA.i18n.init();
+  WA.motion.init();
 })();

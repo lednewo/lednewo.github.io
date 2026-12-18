@@ -91,11 +91,14 @@
 }
 
 .pres-facts dd {
+  overflow-wrap: anywhere;
   margin: 0;
   color: var(--ink);
 }
 
 @media (max-width: 560px) {
+  .header-tools .pres-noprint { padding-inline: .5rem; font-size: .78rem; }
+
   .pres-hero {
     grid-template-columns: 1fr;
   }
